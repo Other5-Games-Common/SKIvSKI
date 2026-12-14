@@ -24,6 +24,14 @@
 			"Enabled": true
 		},
 		{
+			"Name": "Other5Countess",
+			"Enabled": true
+		},
+		{
+			"Name": "Other5Gideon",
+			"Enabled": true
+		},
+		{
 			"Name": "ProceduralMeshComponent",
 			"Enabled": true
 		},
